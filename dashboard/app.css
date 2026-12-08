@@ -141,3 +141,10 @@ tbody tr[data-selected="true"] { background: color-mix(in srgb, var(--accent) 8%
 .peers { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .peers li { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
 .peers li b { font-weight: 650; }
+
+.verdict { display: inline-flex; align-items: center; min-height: 24px; padding: 2px 8px; border-radius: 999px; font-family: var(--font-num); font-size: 12px; font-weight: 600; letter-spacing: 0.02em; white-space: nowrap; }
+.verdict-farm { background: var(--accent); color: var(--surface); }
+.verdict-marginal { background: color-mix(in srgb, var(--accent) 16%, var(--surface)); color: var(--accent); border: 1px solid var(--accent); }
+.verdict-watch { background: var(--canvas); color: var(--muted); border: 1px solid var(--border); }
+table.plain tbody tr { cursor: default; }
+table.plain tbody tr:hover { background: transparent; }

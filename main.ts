@@ -141,7 +141,7 @@ function main(): void {
   );
   console.log(
     `token-radar: ${build.rows.length} rows ` +
-      `(${build.watchlistSize} watchlist + ${build.earlySize} early), ` +
+      `(${build.watchlistSize} watchlist + ${build.earlySize} early + ${build.aboveFloorSize} above floor), ` +
       `top ${top.slug} $${top.implied_value_usd.toLocaleString("en-US")}, ` +
       `total implied $${total.toLocaleString("en-US")} -> ${outputDir}`,
   );
